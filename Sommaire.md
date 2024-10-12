@@ -1,4 +1,4 @@
-[[Le-Speedrun|Qu'est-ce que le speedrun ?]]
+[[Qu'est-ce que le speedrun ?]]
 
 [[Les différents types de speedrun]]
 
