@@ -1,4 +1,4 @@
-= Qu'est-ce que le Speedrun ? =
+=== Qu'est-ce que le Speedrun ? ===
 
 '''Le speedrun''' est une pratique consistant à terminer un jeu vidéo le plus rapidement possible, souvent en utilisant des techniques spécifiques pour optimiser chaque étape. Le speedrun est une activité où les joueurs (appelés "speedrunners") mettent à l'épreuve leur maîtrise des jeux et leur capacité à améliorer constamment leurs performances. Cela implique une profonde connaissance des mécaniques de jeu, des raccourcis et des astuces qui permettent de gagner de précieuses secondes.
 
