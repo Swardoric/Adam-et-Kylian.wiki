@@ -2,7 +2,7 @@ Dans cet article vous pourrez découvrir des informations sur ce que est le spee
 
 [[Le-Speedrun|Qu'est-ce que le speedrun ?]]
 
-[[Les Différents types de speedrun]]
+[[Les différents types de speedrun]]
 
 [[La communauté des Speedrunners]]
 
