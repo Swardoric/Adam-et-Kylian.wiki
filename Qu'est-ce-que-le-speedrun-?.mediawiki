@@ -1,0 +1,12 @@
+Le '''speedrun''' est une pratique qui consiste à terminer un jeu vidéo le plus rapidement possible, souvent en utilisant des techniques, des raccourcis, ou même des '''glitchs'''. Les glitch sont des erreurs de code qui permettent aux joueurs d'exploiter le jeu d'une manière imprévue par les développeurs, afin de gagner du temps.
+
+Les speedruns peuvent être fait de plusieurs manières, avec des catégories différentes, telles que :
+* '''Any%''' : terminer le jeu de la façon la plus rapide possible, sans se soucier d'atteindre des objectifs secondaires.
+* '''100%''' : compléter le jeu en remplissant tous les objectifs, en récupérant tous les objets.
+* '''Glitchless''' : finir le jeu sans utiliser de bugs ou de glitchs, permettant une course plus prévu par les développeurs.
+
+Les '''communautés de speedrun''' se rassemblent souvent pour partager des techniques, organiser des compétitions, ou même participer à des événements caritatifs, tels que '''Games Done Quick'''. Ces événements, retransmis en direct, montrent des speedrunners en pleine action tout en récoltant des fonds pour de bonnes causes.
+
+Le speedrun est une activité qui demande beaucoup de pratique, une grande connaissance du jeu et une bonne dose de patience, car chaque fraction de seconde peut compter pour atteindre un nouveau record personnel ou un record mondial !
+
+Des sites comme [https://www.speedrun.com Speedrun.com] existent et rassemble une grande partie des classements et des ressources des différentes communautés.
